@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T06:07:49.555907+00:00",
+ "generated_at": "2026-12-09T06:07:05.377804+00:00",
  "slots": [
   {
    "iso": "2026-12-15T12:00:00-06:00",
@@ -24,6 +24,12 @@
    "label": "Fri, Dec 18",
    "time": "12:00 p.m.",
    "msg": "Hi Rob — can we talk Fri, Dec 18 at 12:00 p.m. Central?"
+  },
+  {
+   "iso": "2026-12-22T12:00:00-06:00",
+   "label": "Tue, Dec 22",
+   "time": "12:00 p.m.",
+   "msg": "Hi Rob — can we talk Tue, Dec 22 at 12:00 p.m. Central?"
   }
  ]
 }
