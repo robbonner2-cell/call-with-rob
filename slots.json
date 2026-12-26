@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:07:38.766676+00:00",
+ "generated_at": "2026-12-26T06:07:35.349224+00:00",
  "slots": [
   {
    "iso": "2026-12-29T08:00:00-06:00",
@@ -8,10 +8,10 @@
    "msg": "Hi Rob — can we talk Tue, Dec 29 at 8:00 a.m. Central?"
   },
   {
-   "iso": "2026-12-30T09:00:00-06:00",
+   "iso": "2026-12-30T08:00:00-06:00",
    "label": "Wed, Dec 30",
-   "time": "9:00 a.m.",
-   "msg": "Hi Rob — can we talk Wed, Dec 30 at 9:00 a.m. Central?"
+   "time": "8:00 a.m.",
+   "msg": "Hi Rob — can we talk Wed, Dec 30 at 8:00 a.m. Central?"
   },
   {
    "iso": "2026-12-31T12:00:00-06:00",
@@ -20,16 +20,16 @@
    "msg": "Hi Rob — can we talk Thu, Dec 31 at 12:00 p.m. Central?"
   },
   {
-   "iso": "2027-01-01T13:00:00-06:00",
+   "iso": "2027-01-01T12:00:00-06:00",
    "label": "Fri, Jan 1",
-   "time": "1:00 p.m.",
-   "msg": "Hi Rob — can we talk Fri, Jan 1 at 1:00 p.m. Central?"
+   "time": "12:00 p.m.",
+   "msg": "Hi Rob — can we talk Fri, Jan 1 at 12:00 p.m. Central?"
   },
   {
-   "iso": "2027-01-05T08:00:00-06:00",
+   "iso": "2027-01-05T12:00:00-06:00",
    "label": "Tue, Jan 5",
-   "time": "8:00 a.m.",
-   "msg": "Hi Rob — can we talk Tue, Jan 5 at 8:00 a.m. Central?"
+   "time": "12:00 p.m.",
+   "msg": "Hi Rob — can we talk Tue, Jan 5 at 12:00 p.m. Central?"
   },
   {
    "iso": "2027-01-06T09:00:00-06:00",
@@ -42,6 +42,12 @@
    "label": "Thu, Jan 7",
    "time": "12:00 p.m.",
    "msg": "Hi Rob — can we talk Thu, Jan 7 at 12:00 p.m. Central?"
+  },
+  {
+   "iso": "2027-01-08T12:00:00-06:00",
+   "label": "Fri, Jan 8",
+   "time": "12:00 p.m.",
+   "msg": "Hi Rob — can we talk Fri, Jan 8 at 12:00 p.m. Central?"
   }
  ]
 }
